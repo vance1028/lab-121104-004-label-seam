@@ -1,0 +1,8 @@
+orientation,booking,alternatives,material
+left,S1,A+C,U7
+left,S2,B+C,U8
+right,S1,B+C,U7
+right,S2,A+C,U8
+any,F4,N,U7
+any,U5,AandB,U7
+right,L10,A,U7
