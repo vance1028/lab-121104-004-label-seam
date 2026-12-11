@@ -13,4 +13,4 @@ cycle,event,buffer_line,material,roles,revocable,reread_through
 6,take,R5,stock,F4-used-D,no,0
 7,offer,R9,U8,V7,yes,12
 9,offer,R10,U7,L10-first,yes,10
-12,after-ack,R11,U7,L10-last,no,12
+12,offer,R11,U7,L10-last,no,12
