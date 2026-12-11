@@ -1,4 +1,4 @@
 cycle,choice,urgent_request,prior_window,smaller_request
 4,early-plate,U5,5-14,F4-not-yet-claimed
-4,small-first,U5,10-20,F4-actually-printed
+4,small-first,U5,10-20,F4-D-committed
 5,same-attempt,U5,5-14,read-current-D-occupation
