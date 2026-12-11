@@ -1,0 +1,7 @@
+case,option,board,first_ready,latest_each_second_half,paper_first,paper_last,separator
+boundary,early,U7,5,7|8|9|10,5,14,near
+boundary,flex-left,U7,9,14|15|16|17,10,19,near
+boundary,flex-right,U7,9,14|15|16|17,10,19,far
+boundary,old-a,U8,12,16|17|18|19,12,21,near
+boundary,old-b,U8,20,24|25|26|27,20,29,far
+boundary,letter,U8,12,12|13|14|15,12,15,narrow

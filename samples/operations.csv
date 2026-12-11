@@ -1,0 +1,8 @@
+case,cycle,kind,id,material,line,amount
+boundary,1,carry,O1,A,2,2
+boundary,2,reserve,J2,AorB,3,8
+boundary,3,cut,U3,B,0,2
+boundary,4,ready,PR0,B,0,1
+boundary,5,witness,W5,B,2,0
+boundary,6,request,U6,B,2,3
+boundary,7,repeat,PR0,B,0,1

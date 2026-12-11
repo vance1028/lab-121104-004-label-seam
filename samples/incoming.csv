@@ -1,0 +1,10 @@
+case,arrival,event,id,left,right,material,start,end
+boundary,1,carry,S1,head-a,head-b,U7,0,7
+boundary,2,carry,S2,head-a,head-b,U8,0,7
+boundary,3,identity,P3,,,,0,0
+boundary,5,attempt-begin,U5,head-a,head-b,U7,0,7
+boundary,6,witness,T6,head-b,,U7,0,0
+boundary,7,request,V7,head-a,,U8,0,3
+boundary,9,attempt-begin,U5,head-a,head-b,U7,0,7
+boundary,18,query,S1,head-a,head-b,U7,0,7
+boundary,20,repeat,U5,head-a,head-b,U7,0,7
